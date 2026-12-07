@@ -1,0 +1,9 @@
+niboburger.name=NIBO Burger (ATmega16A, 15 MHz)
+niboburger.build.mcu=atmega16
+niboburger.build.f_cpu=15000000L
+niboburger.build.core=arduino
+niboburger.build.variant=niboburger
+niboburger.build.board=AVR_NIBOBURGER
+niboburger.upload.maximum_size=16384
+niboburger.upload.maximum_data_size=1024
+niboburger.upload.tool.default=avrdude
